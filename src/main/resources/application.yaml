@@ -1,0 +1,57 @@
+#Spring
+spring:
+  application:
+    name: hotel-api-backend
+
+  messages:
+    basename: validation/validationMessages,logMessages
+
+  #Database
+  datasource:
+    url: jdbc:h2:mem:testdb
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+      leak-detection-threshold: 60000
+
+  #Sql
+  sql:
+    init:
+      mode: never
+
+  #Jpa
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  time-zone: UTC
+
+  #Liquibase
+  liquibase:
+    change-log: classpath:db/changeLog/master.yaml
+    enabled: true
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+
+#Server
+server:
+  port: 8092
+  tomcat:
+    encoded-solidus-handling: decode

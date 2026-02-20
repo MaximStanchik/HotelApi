@@ -1,0 +1,193 @@
+﻿### Base URLs (Hotel API backend)
+@host = http://localhost:8092
+@ct = application/json
+
+@api_base = /property-view
+@api_hotels = {{api_base}}/hotels
+@api_search = {{api_base}}/search
+@api_histogram = {{api_base}}/histogram
+
+@hotelId = 1
+
+### GET /property-view/hotels
+GET {{host}}{{api_hotels}}
+Accept: {{ct}}
+
+### GET /property-view/hotels (positive: should return 200 even without Accept)
+GET {{host}}{{api_hotels}}
+
+### GET /property-view/hotels/{id}
+GET {{host}}{{api_hotels}}/{{hotelId}}
+Accept: {{ct}}
+
+### GET /property-view/hotels/{id} (negative: id is not a number -> 400)
+GET {{host}}{{api_hotels}}/not-a-number
+Accept: {{ct}}
+
+### GET /property-view/hotels/{id} (negative: likely missing -> 404)
+GET {{host}}{{api_hotels}}/999999
+Accept: {{ct}}
+
+### GET /property-view/search?city=minsk
+GET {{host}}{{api_search}}?city=minsk
+Accept: {{ct}}
+
+### GET /property-view/search (positive: no params -> 200)
+GET {{host}}{{api_search}}
+Accept: {{ct}}
+
+### GET /property-view/search (negative: invalid amenity -> 400)
+GET {{host}}{{api_search}}?amenity=%40%40%40
+Accept: {{ct}}
+
+### POST /property-view/hotels (create)
+POST {{host}}{{api_hotels}}
+Content-Type: {{ct}}
+
+{
+  "name": "Demo Hotel",
+  "description": "Created from http client",
+  "brand": "DemoBrand",
+  "address": {
+    "houseNumber": 10,
+    "street": "Lenina",
+    "city": "Minsk",
+    "country": "Belarus",
+    "postCode": "220000"
+  },
+  "contacts": [
+    {"contactType": "PHONE", "contactValue": "+375 29 000-00-00", "displayOrder": 0},
+    {"contactType": "EMAIL", "contactValue": "demo@example.com", "displayOrder": 1}
+  ],
+  "arrivalTime": {
+    "checkIn": "14:00",
+    "checkOut": "12:00"
+  }
+}
+
+### POST /property-view/hotels (negative: missing body -> 400)
+POST {{host}}{{api_hotels}}
+Content-Type: {{ct}}
+
+### POST /property-view/hotels (negative: null JSON body -> 400)
+POST {{host}}{{api_hotels}}
+Content-Type: {{ct}}
+
+null
+
+### POST /property-view/hotels (negative: empty JSON -> 400)
+POST {{host}}{{api_hotels}}
+Content-Type: {{ct}}
+
+{}
+
+### POST /property-view/hotels (negative: invalid contacts enum -> 400)
+POST {{host}}{{api_hotels}}
+Content-Type: {{ct}}
+
+{
+  "name": "Demo Hotel",
+  "description": "Created from http client",
+  "brand": "DemoBrand",
+  "address": {
+    "houseNumber": 10,
+    "street": "Lenina",
+    "city": "Minsk",
+    "country": "Belarus",
+    "postCode": "220000"
+  },
+  "contacts": [
+    {"contactType": "BAD", "contactValue": "+375 29 000-00-00", "displayOrder": 0}
+  ],
+  "arrivalTime": {
+    "checkIn": "14:00",
+    "checkOut": "12:00"
+  }
+}
+
+### POST /property-view/hotels/{id}/amenities
+POST {{host}}{{api_hotels}}/{{hotelId}}/amenities
+Content-Type: {{ct}}
+
+{
+  "amenities": [
+    "Free parking",
+    "Free WiFi",
+    "Fitness center"
+  ]
+}
+
+### POST /property-view/hotels/{id}/amenities (positive: duplicates allowed -> 204)
+POST {{host}}{{api_hotels}}/{{hotelId}}/amenities
+Content-Type: {{ct}}
+
+{
+  "amenities": [
+    "Free WiFi",
+    "Free WiFi"
+  ]
+}
+
+### POST /property-view/hotels/{id}/amenities (negative: missing body -> 400)
+POST {{host}}{{api_hotels}}/{{hotelId}}/amenities
+Content-Type: {{ct}}
+
+### POST /property-view/hotels/{id}/amenities (negative: null JSON body -> 400)
+POST {{host}}{{api_hotels}}/{{hotelId}}/amenities
+Content-Type: {{ct}}
+
+null
+
+### POST /property-view/hotels/{id}/amenities (negative: empty JSON -> 400)
+POST {{host}}{{api_hotels}}/{{hotelId}}/amenities
+Content-Type: {{ct}}
+
+{}
+
+### POST /property-view/hotels/{id}/amenities (negative: amenities null -> 400)
+POST {{host}}{{api_hotels}}/{{hotelId}}/amenities
+Content-Type: {{ct}}
+
+{
+  "amenities": null
+}
+
+### POST /property-view/hotels/{id}/amenities (negative: amenities empty -> 400)
+POST {{host}}{{api_hotels}}/{{hotelId}}/amenities
+Content-Type: {{ct}}
+
+{
+  "amenities": []
+}
+
+### POST /property-view/hotels/{id}/amenities (negative: amenities has blank item -> 400)
+POST {{host}}{{api_hotels}}/{{hotelId}}/amenities
+Content-Type: {{ct}}
+
+{
+  "amenities": [
+    " "
+  ]
+}
+
+### POST /property-view/hotels/{id}/amenities (negative: id is not a number -> 400)
+POST {{host}}{{api_hotels}}/not-a-number/amenities
+Content-Type: {{ct}}
+
+{
+  "amenities": [
+    "Free WiFi"
+  ]
+}
+
+### GET /property-view/histogram/city
+GET {{host}}{{api_histogram}}/city
+Accept: {{ct}}
+
+### GET /property-view/histogram (negative: unsupported param -> 400)
+GET {{host}}{{api_histogram}}/bad
+Accept: {{ct}}
+
+### GET /property-view/histogram/amenities
+GET {{host}}{{api_histogram}}/amenities
+Accept: {{ct}}

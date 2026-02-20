@@ -1,0 +1,266 @@
+2026-02-20 13:23:35.745 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-20 13:23:35.782 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 17772 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-20 13:23:35.782 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-20 13:23:36.747 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-20 13:23:36.801 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 47 ms. Found 1 JPA repository interface.
+2026-02-20 13:23:37.220 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-20 13:23:37.229 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-20 13:23:37.230 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-20 13:23:37.231 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-20 13:23:37.296 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-20 13:23:37.296 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1480 ms
+2026-02-20 13:23:37.318 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-20 13:23:37.492 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-20 13:23:37.494 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-20 13:23:37.502 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-20 13:23:37.652 INFO  [main] liquibase.database - Set default schema name to PUBLIC
+2026-02-20 13:23:37.843 INFO  [main] liquibase.command - Logging exception.
+2026-02-20 13:23:37.843 INFO  [main] liquibase.ui - ERROR: Exception Details
+2026-02-20 13:23:37.844 INFO  [main] liquibase.ui - ERROR: Exception Primary Class:  ChangeLogParseException
+2026-02-20 13:23:37.844 INFO  [main] liquibase.ui - ERROR: Exception Primary Reason:  The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+2026-02-20 13:23:37.844 INFO  [main] liquibase.ui - ERROR: Exception Primary Source:  4.27.0
+2026-02-20 13:23:37.844 INFO  [main] liquibase.command - Command execution complete
+2026-02-20 13:23:37.845 WARN  [main] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [org/springframework/boot/autoconfigure/liquibase/LiquibaseAutoConfiguration$LiquibaseConfiguration.class]: liquibase.exception.CommandExecutionException: liquibase.exception.ChangeLogParseException: Error parsing classpath:db/changeLog/master.yaml : The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+2026-02-20 13:23:37.845 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-20 13:23:37.847 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-20 13:23:37.849 INFO  [main] o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-02-20 13:23:37.856 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-02-20 13:23:37.869 ERROR [main] o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [org/springframework/boot/autoconfigure/liquibase/LiquibaseAutoConfiguration$LiquibaseConfiguration.class]: liquibase.exception.CommandExecutionException: liquibase.exception.ChangeLogParseException: Error parsing classpath:db/changeLog/master.yaml : The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1786)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:313)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1234)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:952)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:624)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at org.stanchik.hotelApi.HotelApiApplication.main(HotelApiApplication.java:10)
+Caused by: liquibase.exception.UnexpectedLiquibaseException: liquibase.exception.CommandExecutionException: liquibase.exception.ChangeLogParseException: Error parsing classpath:db/changeLog/master.yaml : The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+	at liquibase.integration.spring.SpringLiquibase.afterPropertiesSet(SpringLiquibase.java:259)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1833)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1782)
+	... 18 common frames omitted
+Caused by: liquibase.exception.CommandExecutionException: liquibase.exception.ChangeLogParseException: Error parsing classpath:db/changeLog/master.yaml : The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+	at liquibase.command.CommandScope.execute(CommandScope.java:257)
+	at liquibase.Liquibase.lambda$update$0(Liquibase.java:245)
+	at liquibase.Scope.lambda$child$0(Scope.java:190)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.Scope.child(Scope.java:189)
+	at liquibase.Scope.child(Scope.java:168)
+	at liquibase.Liquibase.runInScope(Liquibase.java:1436)
+	at liquibase.Liquibase.update(Liquibase.java:234)
+	at liquibase.Liquibase.update(Liquibase.java:212)
+	at liquibase.integration.spring.SpringLiquibase.performUpdate(SpringLiquibase.java:297)
+	at liquibase.integration.spring.SpringLiquibase.lambda$afterPropertiesSet$0(SpringLiquibase.java:249)
+	at liquibase.Scope.lambda$child$0(Scope.java:190)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.Scope.child(Scope.java:189)
+	at liquibase.Scope.child(Scope.java:168)
+	at liquibase.Scope.child(Scope.java:256)
+	at liquibase.integration.spring.SpringLiquibase.afterPropertiesSet(SpringLiquibase.java:242)
+	... 20 common frames omitted
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing classpath:db/changeLog/master.yaml : The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+	at liquibase.parser.core.yaml.YamlChangeLogParser.parse(YamlChangeLogParser.java:96)
+	at liquibase.command.core.helpers.DatabaseChangelogCommandStep.lambda$getDatabaseChangeLog$0(DatabaseChangelogCommandStep.java:129)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.Scope.child(Scope.java:175)
+	at liquibase.command.core.helpers.DatabaseChangelogCommandStep.getDatabaseChangeLog(DatabaseChangelogCommandStep.java:128)
+	at liquibase.command.core.helpers.DatabaseChangelogCommandStep.run(DatabaseChangelogCommandStep.java:87)
+	at liquibase.command.CommandScope.execute(CommandScope.java:219)
+	... 36 common frames omitted
+Caused by: liquibase.exception.SetupException: The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+	at liquibase.changelog.DatabaseChangeLog.handleChildNode(DatabaseChangeLog.java:465)
+	at liquibase.changelog.DatabaseChangeLog.load(DatabaseChangeLog.java:390)
+	at liquibase.parser.core.yaml.YamlChangeLogParser.parse(YamlChangeLogParser.java:90)
+	... 42 common frames omitted
+Caused by: liquibase.exception.LiquibaseException: The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+	at liquibase.changelog.DatabaseChangeLog.include(DatabaseChangeLog.java:987)
+	at liquibase.changelog.DatabaseChangeLog.handleChildNode(DatabaseChangeLog.java:455)
+	... 44 common frames omitted
+Caused by: liquibase.exception.ChangeLogParseException: The file db/changeLog/changes/001-insert-into-user_credentials.yaml was not found in the configured search path:
+    - Spring classpath
+More locations can be added with the 'searchPath' parameter.
+	at liquibase.changelog.DatabaseChangeLog.include(DatabaseChangeLog.java:949)
+	... 45 common frames omitted
+2026-02-20 13:25:53.242 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-20 13:25:53.274 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 1872 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-20 13:25:53.275 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-20 13:25:53.967 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-20 13:25:54.039 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 66 ms. Found 1 JPA repository interface.
+2026-02-20 13:25:54.519 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-20 13:25:54.527 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-20 13:25:54.529 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-20 13:25:54.529 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-20 13:25:54.582 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-20 13:25:54.582 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1273 ms
+2026-02-20 13:25:54.606 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-20 13:25:54.768 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-20 13:25:54.770 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-20 13:25:54.779 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-20 13:25:55.604 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-20 13:25:55.665 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-20 13:25:55.697 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-20 13:26:00.851 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-20 13:26:00.884 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 2132 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-20 13:26:00.885 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-20 13:26:01.531 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-20 13:26:01.590 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 53 ms. Found 1 JPA repository interface.
+2026-02-20 13:26:02.034 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-20 13:26:02.042 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-20 13:26:02.042 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-20 13:26:02.042 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-20 13:26:02.091 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-20 13:26:02.091 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1170 ms
+2026-02-20 13:26:02.112 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-20 13:26:02.277 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-20 13:26:02.279 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-20 13:26:02.289 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-20 13:26:02.414 INFO  [main] liquibase.database - Set default schema name to PUBLIC
+2026-02-20 13:26:02.686 INFO  [main] liquibase.changelog - Creating database history table with name: PUBLIC.DATABASECHANGELOG
+2026-02-20 13:26:02.748 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-20 13:26:02.816 INFO  [main] liquibase.lockservice - Successfully acquired change log lock
+2026-02-20 13:26:02.817 INFO  [main] liquibase.command - Using deploymentId: 1583162816
+2026-02-20 13:26:02.818 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-20 13:26:02.863 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade
+2026-02-20 13:26:02.871 INFO  [main] liquibase.changelog - Table address created
+2026-02-20 13:26:02.874 INFO  [main] liquibase.changelog - Table contacts created
+2026-02-20 13:26:02.876 INFO  [main] liquibase.changelog - Table arrival_time created
+2026-02-20 13:26:02.878 INFO  [main] liquibase.changelog - Table hotel created
+2026-02-20 13:26:02.883 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (address_id)
+2026-02-20 13:26:02.884 INFO  [main] liquibase.changelog - Foreign key constraint added to contacts (hotel_id)
+2026-02-20 13:26:02.886 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (arrival_time_id)
+2026-02-20 13:26:02.888 INFO  [main] liquibase.changelog - Table hotel_amenities created
+2026-02-20 13:26:02.890 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel_amenities (hotel_id)
+2026-02-20 13:26:02.891 INFO  [main] liquibase.changelog - Primary key added to hotel_amenities (hotel_id, amenity)
+2026-02-20 13:26:02.892 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade ran successfully in 28ms
+2026-02-20 13:26:02.915 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade
+2026-02-20 13:26:02.917 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:02.919 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:02.921 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:02.922 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.923 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.923 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.924 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.925 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.926 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:02.926 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:02.927 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:02.928 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.929 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.929 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.930 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.931 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:02.931 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:02.931 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:02.932 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.933 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.934 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.939 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.939 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:02.940 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:02.942 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:02.943 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.944 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.945 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.946 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.947 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:02.949 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:02.951 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:02.953 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.954 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.956 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.958 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.960 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:02.962 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:02.963 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:02.966 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.973 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.976 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.984 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.985 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:02.987 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:02.993 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:02.994 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.995 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:02.997 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:02.999 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:03.001 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:03.002 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:03.003 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:03.004 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:03.005 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:03.009 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:03.011 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:03.012 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:03.014 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:03.015 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:03.016 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:03.017 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:03.018 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:03.018 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:03.019 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-20 13:26:03.019 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-20 13:26:03.020 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-20 13:26:03.020 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:03.021 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-20 13:26:03.021 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:03.022 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-20 13:26:03.030 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-20 13:26:03.031 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-20 13:26:03.032 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-20 13:26:03.033 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-20 13:26:03.034 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade ran successfully in 118ms
+2026-02-20 13:26:03.041 INFO  [main] liquibase.util - UPDATE SUMMARY
+2026-02-20 13:26:03.042 INFO  [main] liquibase.util - Run:                          2
+2026-02-20 13:26:03.042 INFO  [main] liquibase.util - Previously run:               0
+2026-02-20 13:26:03.042 INFO  [main] liquibase.util - Filtered out:                 0
+2026-02-20 13:26:03.042 INFO  [main] liquibase.util - -------------------------------
+2026-02-20 13:26:03.042 INFO  [main] liquibase.util - Total change sets:            2
+2026-02-20 13:26:03.042 INFO  [main] liquibase.util - Update summary generated
+2026-02-20 13:26:03.044 INFO  [main] liquibase.command - Update command completed successfully.
+2026-02-20 13:26:03.044 INFO  [main] liquibase.ui - Liquibase: Update has been successful. Rows affected: 73
+2026-02-20 13:26:03.045 INFO  [main] liquibase.lockservice - Successfully released change log lock
+2026-02-20 13:26:03.046 INFO  [main] liquibase.command - Command execution complete
+2026-02-20 13:26:03.094 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-20 13:26:03.149 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-20 13:26:03.182 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-20 13:26:03.383 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-20 13:26:04.371 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-20 13:26:04.397 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-20 13:26:04.596 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-20 13:26:05.117 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-20 13:26:05.486 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8092"]
+2026-02-20 13:26:05.499 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8092 (http) with context path ''
+2026-02-20 13:26:05.505 INFO  [main] o.s.hotelApi.HotelApiApplication - Started HotelApiApplication in 5.104 seconds (process running for 5.811)
+2026-02-20 13:26:11.593 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-20 13:26:11.595 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-20 13:26:11.596 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

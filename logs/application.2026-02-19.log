@@ -1,0 +1,1413 @@
+2026-02-19 19:46:50.409 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-19 19:46:50.466 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 18852 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-19 19:46:50.468 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-19 19:46:51.156 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19 19:46:51.208 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 46 ms. Found 1 JPA repository interface.
+2026-02-19 19:46:51.602 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-19 19:46:51.610 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-19 19:46:51.612 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-19 19:46:51.613 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19 19:46:51.667 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-19 19:46:51.668 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1132 ms
+2026-02-19 19:46:51.785 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-19 19:46:51.933 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-19 19:46:51.934 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-19 19:46:51.989 INFO  [main] liquibase.database - Set default schema name to PUBLIC
+2026-02-19 19:46:52.287 INFO  [main] liquibase.changelog - Creating database history table with name: PUBLIC.DATABASECHANGELOG
+2026-02-19 19:46:52.358 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 19:46:52.425 INFO  [main] liquibase.lockservice - Successfully acquired change log lock
+2026-02-19 19:46:52.426 INFO  [main] liquibase.command - Using deploymentId: 1519612426
+2026-02-19 19:46:52.427 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 19:46:52.472 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade
+2026-02-19 19:46:52.480 INFO  [main] liquibase.changelog - Table address created
+2026-02-19 19:46:52.483 INFO  [main] liquibase.changelog - Table contacts created
+2026-02-19 19:46:52.485 INFO  [main] liquibase.changelog - Table arrival_time created
+2026-02-19 19:46:52.487 INFO  [main] liquibase.changelog - Table hotel created
+2026-02-19 19:46:52.492 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (address_id)
+2026-02-19 19:46:52.493 INFO  [main] liquibase.changelog - Foreign key constraint added to contacts (hotel_id)
+2026-02-19 19:46:52.495 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (arrival_time_id)
+2026-02-19 19:46:52.495 INFO  [main] liquibase.changelog - Table hotel_amenities created
+2026-02-19 19:46:52.497 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel_amenities (hotel_id)
+2026-02-19 19:46:52.499 INFO  [main] liquibase.changelog - Primary key added to hotel_amenities (hotel_id, amenity)
+2026-02-19 19:46:52.500 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade ran successfully in 27ms
+2026-02-19 19:46:52.526 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade
+2026-02-19 19:46:52.528 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.529 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.532 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.533 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.534 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.535 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.536 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.537 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.537 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.538 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.539 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.539 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.541 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.541 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.542 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.543 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.543 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.544 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.545 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.546 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.546 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.547 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.547 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.549 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.550 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.550 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.552 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.552 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.553 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.553 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.554 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.555 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.555 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.556 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.557 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.558 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.559 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.560 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.561 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.563 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.565 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.567 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.568 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.570 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.571 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.575 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.577 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.578 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.580 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.581 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.583 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.585 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.586 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.587 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.588 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.589 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.590 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.592 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.593 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.595 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.596 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.597 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.597 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.598 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.599 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:46:52.600 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:46:52.601 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:46:52.601 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.602 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:46:52.603 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.603 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:46:52.604 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade ran successfully in 77ms
+2026-02-19 19:46:52.613 INFO  [main] liquibase.util - UPDATE SUMMARY
+2026-02-19 19:46:52.613 INFO  [main] liquibase.util - Run:                          2
+2026-02-19 19:46:52.613 INFO  [main] liquibase.util - Previously run:               0
+2026-02-19 19:46:52.613 INFO  [main] liquibase.util - Filtered out:                 0
+2026-02-19 19:46:52.613 INFO  [main] liquibase.util - -------------------------------
+2026-02-19 19:46:52.613 INFO  [main] liquibase.util - Total change sets:            2
+2026-02-19 19:46:52.614 INFO  [main] liquibase.util - Update summary generated
+2026-02-19 19:46:52.616 INFO  [main] liquibase.command - Update command completed successfully.
+2026-02-19 19:46:52.616 INFO  [main] liquibase.ui - Liquibase: Update has been successful. Rows affected: 73
+2026-02-19 19:46:52.617 INFO  [main] liquibase.lockservice - Successfully released change log lock
+2026-02-19 19:46:52.618 INFO  [main] liquibase.command - Command execution complete
+2026-02-19 19:46:52.664 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19 19:46:52.708 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-19 19:46:52.742 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-19 19:46:52.923 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19 19:46:53.525 INFO  [main] o.h.m.i.EntityInstantiatorPojoStandard - HHH000182: No default (no-argument) constructor for class: org.stanchik.hotelApi.entity.Hotel (class must be instantiated by Interceptor)
+2026-02-19 19:46:53.551 INFO  [main] o.h.m.i.EntityInstantiatorPojoStandard - HHH000182: No default (no-argument) constructor for class: org.stanchik.hotelApi.entity.ArrivalTime (class must be instantiated by Interceptor)
+2026-02-19 19:46:53.558 INFO  [main] o.h.m.i.EntityInstantiatorPojoStandard - HHH000182: No default (no-argument) constructor for class: org.stanchik.hotelApi.entity.Contacts (class must be instantiated by Interceptor)
+2026-02-19 19:46:53.566 INFO  [main] o.h.m.i.EntityInstantiatorPojoStandard - HHH000182: No default (no-argument) constructor for class: org.stanchik.hotelApi.entity.Address (class must be instantiated by Interceptor)
+2026-02-19 19:46:53.715 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19 19:46:53.746 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 19:46:53.931 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-19 19:46:54.368 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19 19:46:54.664 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8092"]
+2026-02-19 19:46:54.680 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8092 (http) with context path ''
+2026-02-19 19:46:54.686 INFO  [main] o.s.hotelApi.HotelApiApplication - Started HotelApiApplication in 4.74 seconds (process running for 5.355)
+2026-02-19 19:47:19.127 INFO  [http-nio-8092-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19 19:47:19.127 INFO  [http-nio-8092-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-19 19:47:19.128 INFO  [http-nio-8092-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-02-19 19:47:19.164 ERROR [http-nio-8092-exec-1] o.s.h.e.GlobalExceptionHandler - Handled server error: type=NoResourceFoundException, status=500, path=uri=/h2-console, message=No static resource h2-console.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource h2-console.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-19 19:47:19.166 INFO  [http-nio-8092-exec-1] o.s.h.e.GlobalExceptionHandler - Handled server error: type=, status=500, path=uri=/h2-console, message=Internal server error
+2026-02-19 19:47:19.283 ERROR [http-nio-8092-exec-2] o.s.h.e.GlobalExceptionHandler - Handled server error: type=NoResourceFoundException, status=500, path=uri=/favicon.ico, message=No static resource favicon.ico.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-19 19:47:19.284 INFO  [http-nio-8092-exec-2] o.s.h.e.GlobalExceptionHandler - Handled server error: type=, status=500, path=uri=/favicon.ico, message=Internal server error
+2026-02-19 19:49:00.333 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 19:49:00.336 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-19 19:49:00.339 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-19 19:49:05.898 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-19 19:49:05.925 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 1896 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-19 19:49:05.925 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-19 19:49:06.534 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19 19:49:06.581 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 41 ms. Found 1 JPA repository interface.
+2026-02-19 19:49:06.939 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-19 19:49:06.947 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-19 19:49:06.948 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-19 19:49:06.948 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19 19:49:07.001 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-19 19:49:07.001 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1048 ms
+2026-02-19 19:49:07.022 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-19 19:49:07.184 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-19 19:49:07.185 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-19 19:49:07.196 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19 19:49:07.315 INFO  [main] liquibase.database - Set default schema name to PUBLIC
+2026-02-19 19:49:07.555 INFO  [main] liquibase.changelog - Creating database history table with name: PUBLIC.DATABASECHANGELOG
+2026-02-19 19:49:07.619 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 19:49:07.683 INFO  [main] liquibase.lockservice - Successfully acquired change log lock
+2026-02-19 19:49:07.684 INFO  [main] liquibase.command - Using deploymentId: 1519747684
+2026-02-19 19:49:07.685 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 19:49:07.725 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade
+2026-02-19 19:49:07.732 INFO  [main] liquibase.changelog - Table address created
+2026-02-19 19:49:07.734 INFO  [main] liquibase.changelog - Table contacts created
+2026-02-19 19:49:07.736 INFO  [main] liquibase.changelog - Table arrival_time created
+2026-02-19 19:49:07.737 INFO  [main] liquibase.changelog - Table hotel created
+2026-02-19 19:49:07.741 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (address_id)
+2026-02-19 19:49:07.742 INFO  [main] liquibase.changelog - Foreign key constraint added to contacts (hotel_id)
+2026-02-19 19:49:07.744 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (arrival_time_id)
+2026-02-19 19:49:07.745 INFO  [main] liquibase.changelog - Table hotel_amenities created
+2026-02-19 19:49:07.745 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel_amenities (hotel_id)
+2026-02-19 19:49:07.746 INFO  [main] liquibase.changelog - Primary key added to hotel_amenities (hotel_id, amenity)
+2026-02-19 19:49:07.747 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade ran successfully in 21ms
+2026-02-19 19:49:07.768 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade
+2026-02-19 19:49:07.769 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.772 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.774 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.775 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.775 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.776 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.777 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.778 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.780 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.781 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.782 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.783 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.783 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.784 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.784 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.785 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.785 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.786 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.787 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.788 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.789 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.789 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.790 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.790 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.791 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.792 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.792 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.793 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.793 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.794 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.795 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.795 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.797 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.797 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.797 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.798 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.798 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.799 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.799 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.800 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.802 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.803 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.806 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.807 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.807 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.809 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.810 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.811 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.813 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.814 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.815 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.815 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.816 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.817 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.818 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.819 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.820 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.822 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.823 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.824 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.824 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.825 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.826 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.827 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.827 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 19:49:07.828 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 19:49:07.828 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 19:49:07.829 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.830 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 19:49:07.831 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.831 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 19:49:07.832 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade ran successfully in 64ms
+2026-02-19 19:49:07.842 INFO  [main] liquibase.util - UPDATE SUMMARY
+2026-02-19 19:49:07.842 INFO  [main] liquibase.util - Run:                          2
+2026-02-19 19:49:07.842 INFO  [main] liquibase.util - Previously run:               0
+2026-02-19 19:49:07.842 INFO  [main] liquibase.util - Filtered out:                 0
+2026-02-19 19:49:07.842 INFO  [main] liquibase.util - -------------------------------
+2026-02-19 19:49:07.842 INFO  [main] liquibase.util - Total change sets:            2
+2026-02-19 19:49:07.842 INFO  [main] liquibase.util - Update summary generated
+2026-02-19 19:49:07.845 INFO  [main] liquibase.command - Update command completed successfully.
+2026-02-19 19:49:07.845 INFO  [main] liquibase.ui - Liquibase: Update has been successful. Rows affected: 73
+2026-02-19 19:49:07.847 INFO  [main] liquibase.lockservice - Successfully released change log lock
+2026-02-19 19:49:07.848 INFO  [main] liquibase.command - Command execution complete
+2026-02-19 19:49:07.903 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19 19:49:07.943 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-19 19:49:07.968 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-19 19:49:08.206 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19 19:49:08.799 INFO  [main] o.h.m.i.EntityInstantiatorPojoStandard - HHH000182: No default (no-argument) constructor for class: org.stanchik.hotelApi.entity.Hotel (class must be instantiated by Interceptor)
+2026-02-19 19:49:08.822 INFO  [main] o.h.m.i.EntityInstantiatorPojoStandard - HHH000182: No default (no-argument) constructor for class: org.stanchik.hotelApi.entity.ArrivalTime (class must be instantiated by Interceptor)
+2026-02-19 19:49:08.829 INFO  [main] o.h.m.i.EntityInstantiatorPojoStandard - HHH000182: No default (no-argument) constructor for class: org.stanchik.hotelApi.entity.Contacts (class must be instantiated by Interceptor)
+2026-02-19 19:49:08.837 INFO  [main] o.h.m.i.EntityInstantiatorPojoStandard - HHH000182: No default (no-argument) constructor for class: org.stanchik.hotelApi.entity.Address (class must be instantiated by Interceptor)
+2026-02-19 19:49:08.971 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19 19:49:08.994 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 19:49:09.194 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-19 19:49:09.624 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19 19:49:09.926 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8092"]
+2026-02-19 19:49:09.939 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8092 (http) with context path ''
+2026-02-19 19:49:09.945 INFO  [main] o.s.hotelApi.HotelApiApplication - Started HotelApiApplication in 4.409 seconds (process running for 4.875)
+2026-02-19 19:49:14.860 INFO  [http-nio-8092-exec-10] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19 19:49:14.860 INFO  [http-nio-8092-exec-10] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-19 19:49:14.861 INFO  [http-nio-8092-exec-10] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-02-19 19:49:14.889 INFO  [http-nio-8092-exec-10] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=404, path=uri=/favicon.ico, message=No static resource favicon.ico.
+2026-02-19 20:35:15.306 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 20:35:15.328 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-19 20:35:15.332 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-19 21:11:25.471 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-19 21:11:25.501 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 9256 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-19 21:11:25.502 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-19 21:11:26.151 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19 21:11:26.211 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2026-02-19 21:11:26.658 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-19 21:11:26.671 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-19 21:11:26.673 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-19 21:11:26.673 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19 21:11:26.737 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-19 21:11:26.737 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1205 ms
+2026-02-19 21:11:26.772 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-19 21:11:26.939 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-19 21:11:26.941 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-19 21:11:26.950 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19 21:11:27.090 INFO  [main] liquibase.database - Set default schema name to PUBLIC
+2026-02-19 21:11:27.375 INFO  [main] liquibase.changelog - Creating database history table with name: PUBLIC.DATABASECHANGELOG
+2026-02-19 21:11:27.448 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 21:11:27.546 INFO  [main] liquibase.lockservice - Successfully acquired change log lock
+2026-02-19 21:11:27.547 INFO  [main] liquibase.command - Using deploymentId: 1524687546
+2026-02-19 21:11:27.548 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 21:11:27.590 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade
+2026-02-19 21:11:27.600 INFO  [main] liquibase.changelog - Table address created
+2026-02-19 21:11:27.602 INFO  [main] liquibase.changelog - Table contacts created
+2026-02-19 21:11:27.605 INFO  [main] liquibase.changelog - Table arrival_time created
+2026-02-19 21:11:27.607 INFO  [main] liquibase.changelog - Table hotel created
+2026-02-19 21:11:27.611 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (address_id)
+2026-02-19 21:11:27.612 INFO  [main] liquibase.changelog - Foreign key constraint added to contacts (hotel_id)
+2026-02-19 21:11:27.614 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (arrival_time_id)
+2026-02-19 21:11:27.622 INFO  [main] liquibase.changelog - Table hotel_amenities created
+2026-02-19 21:11:27.623 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel_amenities (hotel_id)
+2026-02-19 21:11:27.624 INFO  [main] liquibase.changelog - Primary key added to hotel_amenities (hotel_id, amenity)
+2026-02-19 21:11:27.625 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade ran successfully in 32ms
+2026-02-19 21:11:27.647 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade
+2026-02-19 21:11:27.648 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.650 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.653 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.654 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.654 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.655 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.655 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.656 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.657 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.657 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.658 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.659 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.659 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.660 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.660 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.661 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.661 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.662 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.662 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.663 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.664 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.664 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.665 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.665 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.666 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.667 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.667 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.668 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.668 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.668 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.669 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.670 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.670 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.670 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.671 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.671 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.672 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.673 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.673 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.673 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.674 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.675 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.676 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.677 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.677 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.680 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.680 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.681 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.681 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.682 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.683 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.683 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.684 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.684 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.685 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.685 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.686 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.686 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.687 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.687 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.688 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.688 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.689 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.689 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.689 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:11:27.690 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:11:27.690 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:11:27.691 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.691 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:11:27.692 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.692 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:11:27.699 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:11:27.700 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:11:27.701 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:11:27.702 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:11:27.703 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade ran successfully in 56ms
+2026-02-19 21:11:27.709 INFO  [main] liquibase.util - UPDATE SUMMARY
+2026-02-19 21:11:27.709 INFO  [main] liquibase.util - Run:                          2
+2026-02-19 21:11:27.709 INFO  [main] liquibase.util - Previously run:               0
+2026-02-19 21:11:27.709 INFO  [main] liquibase.util - Filtered out:                 0
+2026-02-19 21:11:27.709 INFO  [main] liquibase.util - -------------------------------
+2026-02-19 21:11:27.710 INFO  [main] liquibase.util - Total change sets:            2
+2026-02-19 21:11:27.710 INFO  [main] liquibase.util - Update summary generated
+2026-02-19 21:11:27.712 INFO  [main] liquibase.command - Update command completed successfully.
+2026-02-19 21:11:27.712 INFO  [main] liquibase.ui - Liquibase: Update has been successful. Rows affected: 73
+2026-02-19 21:11:27.713 INFO  [main] liquibase.lockservice - Successfully released change log lock
+2026-02-19 21:11:27.714 INFO  [main] liquibase.command - Command execution complete
+2026-02-19 21:11:27.774 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19 21:11:27.825 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-19 21:11:27.856 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-19 21:11:28.039 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19 21:11:29.043 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19 21:11:29.072 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 21:11:29.277 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-19 21:11:29.849 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19 21:11:30.202 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8092"]
+2026-02-19 21:11:30.219 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8092 (http) with context path ''
+2026-02-19 21:11:30.225 INFO  [main] o.s.hotelApi.HotelApiApplication - Started HotelApiApplication in 5.211 seconds (process running for 5.788)
+2026-02-19 21:21:41.341 INFO  [http-nio-8092-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19 21:21:41.341 INFO  [http-nio-8092-exec-5] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-19 21:21:41.343 INFO  [http-nio-8092-exec-5] o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-02-19 21:21:41.404 INFO  [http-nio-8092-exec-5] o.s.h.service.impl.HotelServiceImpl - Fetched all hotels
+2026-02-19 21:21:45.464 INFO  [http-nio-8092-exec-8] o.s.h.service.impl.HotelServiceImpl - Fetched hotel with ID: 1
+2026-02-19 21:21:49.043 INFO  [http-nio-8092-exec-10] o.s.h.service.impl.HotelServiceImpl - Searching hotels with params: name=null, brand=null, city=minsk, country=null, amenity=null
+2026-02-19 21:21:51.061 INFO  [http-nio-8092-exec-6] o.s.h.service.impl.HotelServiceImpl - Creating hotel...
+2026-02-19 21:21:51.090 INFO  [http-nio-8092-exec-6] o.s.h.service.impl.HotelServiceImpl - Hotel created successfully with ID: 11
+2026-02-19 21:21:54.440 INFO  [http-nio-8092-exec-9] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Malformed or missing request body
+2026-02-19 21:22:15.424 INFO  [http-nio-8092-exec-7] o.s.h.service.impl.HotelServiceImpl - Building histogram by param: amenities
+2026-02-19 21:50:45.190 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 21:50:45.199 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-19 21:50:45.201 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-19 21:53:50.365 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-19 21:53:50.395 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 12940 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-19 21:53:50.396 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-19 21:53:51.003 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19 21:53:51.051 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 1 JPA repository interface.
+2026-02-19 21:53:51.444 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-19 21:53:51.452 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-19 21:53:51.453 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-19 21:53:51.454 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19 21:53:51.503 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-19 21:53:51.503 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1078 ms
+2026-02-19 21:53:51.532 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-19 21:53:51.744 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-19 21:53:51.746 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-19 21:53:51.755 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19 21:53:51.873 INFO  [main] liquibase.database - Set default schema name to PUBLIC
+2026-02-19 21:53:52.163 INFO  [main] liquibase.changelog - Creating database history table with name: PUBLIC.DATABASECHANGELOG
+2026-02-19 21:53:52.231 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 21:53:52.295 INFO  [main] liquibase.lockservice - Successfully acquired change log lock
+2026-02-19 21:53:52.296 INFO  [main] liquibase.command - Using deploymentId: 1527232295
+2026-02-19 21:53:52.297 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 21:53:52.335 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade
+2026-02-19 21:53:52.343 INFO  [main] liquibase.changelog - Table address created
+2026-02-19 21:53:52.345 INFO  [main] liquibase.changelog - Table contacts created
+2026-02-19 21:53:52.347 INFO  [main] liquibase.changelog - Table arrival_time created
+2026-02-19 21:53:52.349 INFO  [main] liquibase.changelog - Table hotel created
+2026-02-19 21:53:52.353 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (address_id)
+2026-02-19 21:53:52.354 INFO  [main] liquibase.changelog - Foreign key constraint added to contacts (hotel_id)
+2026-02-19 21:53:52.356 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (arrival_time_id)
+2026-02-19 21:53:52.356 INFO  [main] liquibase.changelog - Table hotel_amenities created
+2026-02-19 21:53:52.357 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel_amenities (hotel_id)
+2026-02-19 21:53:52.358 INFO  [main] liquibase.changelog - Primary key added to hotel_amenities (hotel_id, amenity)
+2026-02-19 21:53:52.358 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade ran successfully in 22ms
+2026-02-19 21:53:52.381 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade
+2026-02-19 21:53:52.383 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.384 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.386 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.387 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.389 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.390 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.391 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.392 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.393 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.394 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.394 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.395 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.396 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.397 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.398 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.399 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.399 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.400 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.400 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.401 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.401 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.402 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.403 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.403 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.404 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.406 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.407 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.408 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.409 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.409 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.410 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.410 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.411 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.412 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.413 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.414 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.415 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.416 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.417 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.418 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.419 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.420 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.421 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.422 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.423 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.426 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.427 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.427 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.428 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.429 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.431 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.432 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.432 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.433 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.433 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.434 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.435 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.436 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.436 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.438 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.440 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.441 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.442 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.443 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.444 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:53:52.445 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:53:52.446 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:53:52.447 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.448 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:53:52.449 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.449 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:53:52.460 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:53:52.462 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:53:52.464 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:53:52.466 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:53:52.467 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade ran successfully in 85ms
+2026-02-19 21:53:52.478 INFO  [main] liquibase.util - UPDATE SUMMARY
+2026-02-19 21:53:52.478 INFO  [main] liquibase.util - Run:                          2
+2026-02-19 21:53:52.478 INFO  [main] liquibase.util - Previously run:               0
+2026-02-19 21:53:52.478 INFO  [main] liquibase.util - Filtered out:                 0
+2026-02-19 21:53:52.478 INFO  [main] liquibase.util - -------------------------------
+2026-02-19 21:53:52.478 INFO  [main] liquibase.util - Total change sets:            2
+2026-02-19 21:53:52.479 INFO  [main] liquibase.util - Update summary generated
+2026-02-19 21:53:52.481 INFO  [main] liquibase.command - Update command completed successfully.
+2026-02-19 21:53:52.482 INFO  [main] liquibase.ui - Liquibase: Update has been successful. Rows affected: 73
+2026-02-19 21:53:52.483 INFO  [main] liquibase.lockservice - Successfully released change log lock
+2026-02-19 21:53:52.484 INFO  [main] liquibase.command - Command execution complete
+2026-02-19 21:53:52.537 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19 21:53:52.578 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-19 21:53:52.608 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-19 21:53:52.793 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19 21:53:53.612 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19 21:53:53.637 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 21:53:53.806 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-19 21:53:54.237 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19 21:53:54.549 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8092"]
+2026-02-19 21:53:54.564 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8092 (http) with context path ''
+2026-02-19 21:53:54.570 INFO  [main] o.s.hotelApi.HotelApiApplication - Started HotelApiApplication in 4.558 seconds (process running for 5.034)
+2026-02-19 21:54:03.900 INFO  [http-nio-8092-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19 21:54:03.900 INFO  [http-nio-8092-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-19 21:54:03.901 INFO  [http-nio-8092-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-02-19 21:54:03.954 INFO  [http-nio-8092-exec-1] o.s.h.service.impl.HotelServiceImpl - Fetched all hotels
+2026-02-19 21:54:05.955 INFO  [http-nio-8092-exec-2] o.s.h.service.impl.HotelServiceImpl - Fetched all hotels
+2026-02-19 21:54:08.606 INFO  [http-nio-8092-exec-7] o.s.h.service.impl.HotelServiceImpl - Fetched all hotels
+2026-02-19 21:54:10.894 INFO  [http-nio-8092-exec-8] o.s.h.service.impl.HotelServiceImpl - Fetched hotel with ID: 1
+2026-02-19 21:54:12.545 INFO  [http-nio-8092-exec-5] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/not-a-number, message=Invalid request
+2026-02-19 21:54:18.038 INFO  [http-nio-8092-exec-6] o.s.h.service.impl.HotelServiceImpl - Searching hotels with params: name=null, brand=null, city=null, country=null, amenity=null
+2026-02-19 21:54:19.359 INFO  [http-nio-8092-exec-3] o.s.h.service.impl.HotelServiceImpl - Searching hotels with params: name=null, brand=null, city=minsk, country=null, amenity=null
+2026-02-19 21:54:20.785 INFO  [http-nio-8092-exec-4] o.s.h.service.impl.HotelServiceImpl - Fetched hotel with ID: 999999
+2026-02-19 21:54:20.795 INFO  [http-nio-8092-exec-4] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=404, path=uri=/property-view/hotels/999999, message=Hotel not found with id: 999999
+2026-02-19 21:54:23.594 INFO  [http-nio-8092-exec-9] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/not-a-number, message=Invalid request
+2026-02-19 21:54:26.256 INFO  [http-nio-8092-exec-10] o.s.h.service.impl.HotelServiceImpl - Searching hotels with params: name=null, brand=null, city=minsk, country=null, amenity=null
+2026-02-19 21:54:27.178 INFO  [http-nio-8092-exec-1] o.s.h.service.impl.HotelServiceImpl - Searching hotels with params: name=null, brand=null, city=null, country=null, amenity=null
+2026-02-19 21:54:28.903 INFO  [http-nio-8092-exec-2] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/search, message=Validation failed
+2026-02-19 21:54:31.949 INFO  [http-nio-8092-exec-7] o.s.h.service.impl.HotelServiceImpl - Searching hotels with params: name=null, brand=null, city=null, country=null, amenity=null
+2026-02-19 21:54:33.003 INFO  [http-nio-8092-exec-8] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/search, message=Validation failed
+2026-02-19 21:54:35.254 INFO  [http-nio-8092-exec-5] o.s.h.service.impl.HotelServiceImpl - Creating hotel...
+2026-02-19 21:54:35.288 INFO  [http-nio-8092-exec-5] o.s.h.service.impl.HotelServiceImpl - Hotel created successfully with ID: 11
+2026-02-19 21:54:38.261 INFO  [http-nio-8092-exec-6] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels, message=Malformed or missing request body
+2026-02-19 21:54:40.326 INFO  [http-nio-8092-exec-3] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels, message=Malformed or missing request body
+2026-02-19 21:54:41.900 INFO  [http-nio-8092-exec-4] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels, message=Malformed or missing request body
+2026-02-19 21:54:43.676 INFO  [http-nio-8092-exec-9] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels, message=Malformed or missing request body
+2026-02-19 21:54:44.817 INFO  [http-nio-8092-exec-10] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels, message=Validation failed
+2026-02-19 21:54:48.580 INFO  [http-nio-8092-exec-1] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels, message=Malformed or missing request body
+2026-02-19 21:55:16.683 INFO  [http-nio-8092-exec-2] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 3
+2026-02-19 21:55:16.727 WARN  [http-nio-8092-exec-2] o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 23505, SQLState: 23505
+2026-02-19 21:55:16.727 ERROR [http-nio-8092-exec-2] o.h.e.jdbc.spi.SqlExceptionHelper - Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]
+2026-02-19 21:55:16.734 ERROR [http-nio-8092-exec-2] o.s.h.e.GlobalExceptionHandler - Handled server error: type=DataIntegrityViolationException, status=500, path=uri=/property-view/hotels/1/amenities, message=could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; SQL [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; constraint ["PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]]
+org.springframework.dao.DataIntegrityViolationException: could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; SQL [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; constraint ["PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:290)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:566)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:794)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:757)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:676)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:426)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at org.stanchik.hotelApi.service.impl.HotelServiceImpl$$SpringCGLIB$$0.addAmenities(<generated>)
+	at org.stanchik.hotelApi.controller.HotelController.addAmenities(HotelController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.validation.beanvalidation.MethodValidationInterceptor.invoke(MethodValidationInterceptor.java:174)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at org.stanchik.hotelApi.controller.HotelController$$SpringCGLIB$$0.addAmenities(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.hibernate.exception.ConstraintViolationException: could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:108)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:40)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:52)
+	at org.hibernate.persister.collection.mutation.InsertRowsCoordinatorStandard.insertRows(InsertRowsCoordinatorStandard.java:117)
+	at org.hibernate.persister.collection.BasicCollectionPersister.recreate(BasicCollectionPersister.java:119)
+	at org.hibernate.action.internal.CollectionUpdateAction.execute(CollectionUpdateAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:632)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:499)
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:363)
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1403)
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:484)
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2319)
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1976)
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267)
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101)
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:562)
+	... 69 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:23 */ CAST(1 AS BIGINT), 'Free parking')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.index.Index.getDuplicateKeyException(Index.java:527)
+	at org.h2.mvstore.db.MVSecondaryIndex.checkUnique(MVSecondaryIndex.java:223)
+	at org.h2.mvstore.db.MVSecondaryIndex.add(MVSecondaryIndex.java:184)
+	at org.h2.mvstore.db.MVTable.addRow(MVTable.java:519)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:174)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.dml.DataChangeStatement.update(DataChangeStatement.java:74)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:169)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 89 common frames omitted
+2026-02-19 21:55:16.740 INFO  [http-nio-8092-exec-2] o.s.h.e.GlobalExceptionHandler - Handled server error: type=, status=500, path=uri=/property-view/hotels/1/amenities, message=Internal server error
+2026-02-19 21:55:35.425 INFO  [http-nio-8092-exec-7] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 2
+2026-02-19 21:55:35.430 WARN  [http-nio-8092-exec-7] o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 23505, SQLState: 23505
+2026-02-19 21:55:35.431 ERROR [http-nio-8092-exec-7] o.h.e.jdbc.spi.SqlExceptionHelper - Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]
+2026-02-19 21:55:35.431 ERROR [http-nio-8092-exec-7] o.s.h.e.GlobalExceptionHandler - Handled server error: type=DataIntegrityViolationException, status=500, path=uri=/property-view/hotels/1/amenities, message=could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; SQL [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; constraint ["PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]]
+org.springframework.dao.DataIntegrityViolationException: could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; SQL [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; constraint ["PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:290)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:566)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:794)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:757)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:676)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:426)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at org.stanchik.hotelApi.service.impl.HotelServiceImpl$$SpringCGLIB$$0.addAmenities(<generated>)
+	at org.stanchik.hotelApi.controller.HotelController.addAmenities(HotelController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.validation.beanvalidation.MethodValidationInterceptor.invoke(MethodValidationInterceptor.java:174)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at org.stanchik.hotelApi.controller.HotelController$$SpringCGLIB$$0.addAmenities(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.hibernate.exception.ConstraintViolationException: could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:108)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:40)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:52)
+	at org.hibernate.persister.collection.mutation.InsertRowsCoordinatorStandard.insertRows(InsertRowsCoordinatorStandard.java:117)
+	at org.hibernate.persister.collection.BasicCollectionPersister.recreate(BasicCollectionPersister.java:119)
+	at org.hibernate.action.internal.CollectionUpdateAction.execute(CollectionUpdateAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:632)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:499)
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:363)
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1403)
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:484)
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2319)
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1976)
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267)
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101)
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:562)
+	... 69 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:26 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.index.Index.getDuplicateKeyException(Index.java:527)
+	at org.h2.mvstore.db.MVSecondaryIndex.checkUnique(MVSecondaryIndex.java:223)
+	at org.h2.mvstore.db.MVSecondaryIndex.add(MVSecondaryIndex.java:184)
+	at org.h2.mvstore.db.MVTable.addRow(MVTable.java:519)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:174)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.dml.DataChangeStatement.update(DataChangeStatement.java:74)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:169)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 89 common frames omitted
+2026-02-19 21:55:35.433 INFO  [http-nio-8092-exec-7] o.s.h.e.GlobalExceptionHandler - Handled server error: type=, status=500, path=uri=/property-view/hotels/1/amenities, message=Internal server error
+2026-02-19 21:55:40.120 INFO  [http-nio-8092-exec-8] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 2
+2026-02-19 21:55:40.125 WARN  [http-nio-8092-exec-8] o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 23505, SQLState: 23505
+2026-02-19 21:55:40.125 ERROR [http-nio-8092-exec-8] o.h.e.jdbc.spi.SqlExceptionHelper - Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]
+2026-02-19 21:55:40.125 ERROR [http-nio-8092-exec-8] o.s.h.e.GlobalExceptionHandler - Handled server error: type=DataIntegrityViolationException, status=500, path=uri=/property-view/hotels/1/amenities, message=could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; SQL [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; constraint ["PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]]
+org.springframework.dao.DataIntegrityViolationException: could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; SQL [insert into hotel_amenities (hotel_id,amenity) values (?,?)]; constraint ["PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:290)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:566)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:794)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:757)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:676)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:426)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at org.stanchik.hotelApi.service.impl.HotelServiceImpl$$SpringCGLIB$$0.addAmenities(<generated>)
+	at org.stanchik.hotelApi.controller.HotelController.addAmenities(HotelController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.validation.beanvalidation.MethodValidationInterceptor.invoke(MethodValidationInterceptor.java:174)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at org.stanchik.hotelApi.controller.HotelController$$SpringCGLIB$$0.addAmenities(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.hibernate.exception.ConstraintViolationException: could not execute statement [Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]] [insert into hotel_amenities (hotel_id,amenity) values (?,?)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:108)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:40)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:52)
+	at org.hibernate.persister.collection.mutation.InsertRowsCoordinatorStandard.insertRows(InsertRowsCoordinatorStandard.java:117)
+	at org.hibernate.persister.collection.BasicCollectionPersister.recreate(BasicCollectionPersister.java:119)
+	at org.hibernate.action.internal.CollectionUpdateAction.execute(CollectionUpdateAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:632)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:499)
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:363)
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1403)
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:484)
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2319)
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1976)
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267)
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101)
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:562)
+	... 69 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Нарушение уникального индекса или первичного ключа: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"
+Unique index or primary key violation: "PUBLIC.PRIMARY_KEY_D9 ON PUBLIC.HOTEL_AMENITIES(HOTEL_ID, AMENITY) VALUES ( /* key:30 */ CAST(1 AS BIGINT), 'Free WiFi')"; SQL statement:
+insert into hotel_amenities (hotel_id,amenity) values (?,?) [23505-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.index.Index.getDuplicateKeyException(Index.java:527)
+	at org.h2.mvstore.db.MVSecondaryIndex.checkUnique(MVSecondaryIndex.java:223)
+	at org.h2.mvstore.db.MVSecondaryIndex.add(MVSecondaryIndex.java:184)
+	at org.h2.mvstore.db.MVTable.addRow(MVTable.java:519)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:174)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.dml.DataChangeStatement.update(DataChangeStatement.java:74)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:169)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 89 common frames omitted
+2026-02-19 21:55:40.126 INFO  [http-nio-8092-exec-8] o.s.h.e.GlobalExceptionHandler - Handled server error: type=, status=500, path=uri=/property-view/hotels/1/amenities, message=Internal server error
+2026-02-19 21:55:48.559 INFO  [http-nio-8092-exec-5] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Malformed or missing request body
+2026-02-19 21:55:51.404 INFO  [http-nio-8092-exec-6] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Malformed or missing request body
+2026-02-19 21:55:52.687 INFO  [http-nio-8092-exec-3] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Validation failed
+2026-02-19 21:55:54.672 INFO  [http-nio-8092-exec-4] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Validation failed
+2026-02-19 21:55:55.500 INFO  [http-nio-8092-exec-9] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Validation failed
+2026-02-19 21:55:57.037 INFO  [http-nio-8092-exec-10] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Validation failed
+2026-02-19 21:56:01.018 INFO  [http-nio-8092-exec-1] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Validation failed
+2026-02-19 21:56:03.050 INFO  [http-nio-8092-exec-2] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Validation failed
+2026-02-19 21:56:04.468 INFO  [http-nio-8092-exec-7] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/not-a-number/amenities, message=Invalid request
+2026-02-19 21:56:06.589 INFO  [http-nio-8092-exec-8] o.s.h.service.impl.HotelServiceImpl - Building histogram by param: city
+2026-02-19 21:56:13.640 INFO  [http-nio-8092-exec-5] o.s.h.service.impl.HotelServiceImpl - Building histogram by param: bad
+2026-02-19 21:56:13.640 INFO  [http-nio-8092-exec-5] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/histogram/bad, message=Invalid request
+2026-02-19 21:56:15.999 INFO  [http-nio-8092-exec-6] o.s.h.service.impl.HotelServiceImpl - Building histogram by param: amenities
+2026-02-19 21:56:48.466 INFO  [http-nio-8092-exec-3] o.s.h.service.impl.HotelServiceImpl - Building histogram by param: amenities
+2026-02-19 21:56:50.153 INFO  [http-nio-8092-exec-4] o.s.h.service.impl.HotelServiceImpl - Building histogram by param: city
+2026-02-19 21:58:35.017 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 21:58:35.018 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-19 21:58:35.020 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-19 21:58:40.604 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-19 21:58:40.632 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 12088 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-19 21:58:40.633 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-19 21:58:41.257 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19 21:58:41.304 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 1 JPA repository interface.
+2026-02-19 21:58:41.670 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-19 21:58:41.728 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1061 ms
+2026-02-19 21:58:41.750 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-19 21:58:42.133 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-19 21:58:42.134 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-19 21:58:42.143 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19 21:58:42.882 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19 21:58:42.924 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-19 21:58:42.949 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-19 21:58:43.122 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19 21:58:43.944 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19 21:58:43.972 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 21:58:44.259 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-19 21:58:44.800 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19 21:58:45.757 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8092 (http) with context path ''
+2026-02-19 21:58:45.769 INFO  [main] o.s.hotelApi.HotelApiApplication - Started HotelApiApplication in 5.506 seconds (process running for 5.968)
+2026-02-19 21:58:45.782 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 21:58:45.785 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-19 21:58:45.789 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-19 21:59:26.878 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-19 21:59:26.908 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 7648 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-19 21:59:26.909 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-19 21:59:27.538 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19 21:59:27.586 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 1 JPA repository interface.
+2026-02-19 21:59:28.050 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-19 21:59:28.057 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-19 21:59:28.058 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-19 21:59:28.058 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19 21:59:28.108 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-19 21:59:28.109 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1171 ms
+2026-02-19 21:59:28.132 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-19 21:59:28.293 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-19 21:59:28.294 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-19 21:59:28.303 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19 21:59:28.496 INFO  [main] liquibase.database - Set default schema name to PUBLIC
+2026-02-19 21:59:28.766 INFO  [main] liquibase.changelog - Creating database history table with name: PUBLIC.DATABASECHANGELOG
+2026-02-19 21:59:28.845 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 21:59:28.944 INFO  [main] liquibase.lockservice - Successfully acquired change log lock
+2026-02-19 21:59:28.945 INFO  [main] liquibase.command - Using deploymentId: 1527568945
+2026-02-19 21:59:28.947 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 21:59:29.000 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade
+2026-02-19 21:59:29.020 INFO  [main] liquibase.changelog - Table address created
+2026-02-19 21:59:29.021 INFO  [main] liquibase.changelog - Table contacts created
+2026-02-19 21:59:29.023 INFO  [main] liquibase.changelog - Table arrival_time created
+2026-02-19 21:59:29.026 INFO  [main] liquibase.changelog - Table hotel created
+2026-02-19 21:59:29.030 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (address_id)
+2026-02-19 21:59:29.032 INFO  [main] liquibase.changelog - Foreign key constraint added to contacts (hotel_id)
+2026-02-19 21:59:29.033 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (arrival_time_id)
+2026-02-19 21:59:29.034 INFO  [main] liquibase.changelog - Table hotel_amenities created
+2026-02-19 21:59:29.035 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel_amenities (hotel_id)
+2026-02-19 21:59:29.036 INFO  [main] liquibase.changelog - Primary key added to hotel_amenities (hotel_id, amenity)
+2026-02-19 21:59:29.037 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade ran successfully in 34ms
+2026-02-19 21:59:29.053 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade
+2026-02-19 21:59:29.054 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.055 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.057 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.057 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.058 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.059 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.059 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.060 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.060 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.061 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.061 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.062 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.063 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.064 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.064 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.064 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.065 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.065 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.066 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.066 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.067 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.067 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.068 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.069 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.070 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.070 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.071 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.072 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.072 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.073 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.074 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.075 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.075 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.076 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.076 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.077 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.081 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.082 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.083 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.083 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.084 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.085 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.085 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.086 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.086 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.088 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.089 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.089 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.090 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.090 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.091 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.091 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.092 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.092 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.093 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.093 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.094 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.095 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.095 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.096 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.097 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.097 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.098 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.099 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.099 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 21:59:29.100 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 21:59:29.100 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 21:59:29.101 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.101 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 21:59:29.102 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.103 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 21:59:29.109 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:59:29.110 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:59:29.111 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:59:29.111 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 21:59:29.113 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade ran successfully in 59ms
+2026-02-19 21:59:29.119 INFO  [main] liquibase.util - UPDATE SUMMARY
+2026-02-19 21:59:29.119 INFO  [main] liquibase.util - Run:                          2
+2026-02-19 21:59:29.119 INFO  [main] liquibase.util - Previously run:               0
+2026-02-19 21:59:29.119 INFO  [main] liquibase.util - Filtered out:                 0
+2026-02-19 21:59:29.119 INFO  [main] liquibase.util - -------------------------------
+2026-02-19 21:59:29.119 INFO  [main] liquibase.util - Total change sets:            2
+2026-02-19 21:59:29.120 INFO  [main] liquibase.util - Update summary generated
+2026-02-19 21:59:29.121 INFO  [main] liquibase.command - Update command completed successfully.
+2026-02-19 21:59:29.121 INFO  [main] liquibase.ui - Liquibase: Update has been successful. Rows affected: 73
+2026-02-19 21:59:29.123 INFO  [main] liquibase.lockservice - Successfully released change log lock
+2026-02-19 21:59:29.124 INFO  [main] liquibase.command - Command execution complete
+2026-02-19 21:59:29.174 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19 21:59:29.218 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-19 21:59:29.255 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-19 21:59:29.464 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19 21:59:30.281 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19 21:59:30.306 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 21:59:30.478 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-19 21:59:30.929 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19 21:59:31.244 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8092"]
+2026-02-19 21:59:31.258 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8092 (http) with context path ''
+2026-02-19 21:59:31.263 INFO  [main] o.s.hotelApi.HotelApiApplication - Started HotelApiApplication in 4.743 seconds (process running for 5.183)
+2026-02-19 21:59:36.249 INFO  [http-nio-8092-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19 21:59:36.249 INFO  [http-nio-8092-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-19 21:59:36.250 INFO  [http-nio-8092-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-02-19 21:59:36.381 INFO  [http-nio-8092-exec-1] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 3
+2026-02-19 21:59:40.682 INFO  [http-nio-8092-exec-4] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 1
+2026-02-19 21:59:47.377 INFO  [http-nio-8092-exec-3] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Malformed or missing request body
+2026-02-19 21:59:55.227 INFO  [http-nio-8092-exec-5] o.s.h.service.impl.HotelServiceImpl - Creating hotel...
+2026-02-19 21:59:55.243 INFO  [http-nio-8092-exec-5] o.s.h.service.impl.HotelServiceImpl - Hotel created successfully with ID: 11
+2026-02-19 22:02:58.124 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 22:02:58.126 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-19 22:02:58.129 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-19 22:04:25.567 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-19 22:04:25.595 INFO  [main] o.s.hotelApi.HotelApiApplication - Starting HotelApiApplication using Java 21.0.2 with PID 18772 (D:\User\Documents\GitHub\HotelApi\target\classes started by User in D:\User\Documents\GitHub\HotelApi)
+2026-02-19 22:04:25.597 INFO  [main] o.s.hotelApi.HotelApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-19 22:04:26.298 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19 22:04:26.349 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 45 ms. Found 1 JPA repository interface.
+2026-02-19 22:04:26.819 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8092 (http)
+2026-02-19 22:04:26.832 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8092"]
+2026-02-19 22:04:26.833 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-19 22:04:26.833 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19 22:04:26.901 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-19 22:04:26.902 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1269 ms
+2026-02-19 22:04:26.924 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-19 22:04:27.101 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-19 22:04:27.103 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-19 22:04:27.112 INFO  [main] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19 22:04:27.236 INFO  [main] liquibase.database - Set default schema name to PUBLIC
+2026-02-19 22:04:27.488 INFO  [main] liquibase.changelog - Creating database history table with name: PUBLIC.DATABASECHANGELOG
+2026-02-19 22:04:27.552 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 22:04:27.623 INFO  [main] liquibase.lockservice - Successfully acquired change log lock
+2026-02-19 22:04:27.623 INFO  [main] liquibase.command - Using deploymentId: 1527867623
+2026-02-19 22:04:27.625 INFO  [main] liquibase.changelog - Reading from PUBLIC.DATABASECHANGELOG
+2026-02-19 22:04:27.666 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade
+2026-02-19 22:04:27.672 INFO  [main] liquibase.changelog - Table address created
+2026-02-19 22:04:27.674 INFO  [main] liquibase.changelog - Table contacts created
+2026-02-19 22:04:27.676 INFO  [main] liquibase.changelog - Table arrival_time created
+2026-02-19 22:04:27.678 INFO  [main] liquibase.changelog - Table hotel created
+2026-02-19 22:04:27.682 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (address_id)
+2026-02-19 22:04:27.683 INFO  [main] liquibase.changelog - Foreign key constraint added to contacts (hotel_id)
+2026-02-19 22:04:27.684 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel (arrival_time_id)
+2026-02-19 22:04:27.685 INFO  [main] liquibase.changelog - Table hotel_amenities created
+2026-02-19 22:04:27.687 INFO  [main] liquibase.changelog - Foreign key constraint added to hotel_amenities (hotel_id)
+2026-02-19 22:04:27.689 INFO  [main] liquibase.changelog - Primary key added to hotel_amenities (hotel_id, amenity)
+2026-02-19 22:04:27.689 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/001-create-hotel-schema.yaml::001-create-hotel-schema::cascade ran successfully in 22ms
+2026-02-19 22:04:27.711 INFO  [main] liquibase.ui - Running Changeset: db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade
+2026-02-19 22:04:27.713 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.714 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.717 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.718 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.719 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.721 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.721 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.722 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.723 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.724 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.725 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.725 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.726 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.727 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.729 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.730 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.731 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.732 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.733 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.733 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.734 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.737 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.738 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.738 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.739 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.740 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.740 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.741 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.742 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.742 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.743 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.744 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.745 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.745 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.746 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.746 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.746 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.748 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.748 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.749 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.751 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.751 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.754 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.755 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.756 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.758 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.759 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.760 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.762 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.763 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.763 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.764 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.765 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.765 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.766 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.767 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.767 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.770 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.770 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.772 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.772 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.773 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.773 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.774 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.775 INFO  [main] liquibase.changelog - New row inserted into address
+2026-02-19 22:04:27.775 INFO  [main] liquibase.changelog - New row inserted into arrival_time
+2026-02-19 22:04:27.776 INFO  [main] liquibase.changelog - New row inserted into hotel
+2026-02-19 22:04:27.776 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.777 INFO  [main] liquibase.changelog - New row inserted into contacts
+2026-02-19 22:04:27.778 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.778 INFO  [main] liquibase.changelog - New row inserted into hotel_amenities
+2026-02-19 22:04:27.787 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 22:04:27.788 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 22:04:27.789 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 22:04:27.790 INFO  [main] liquibase.changelog - Custom SQL executed
+2026-02-19 22:04:27.792 INFO  [main] liquibase.changelog - ChangeSet db/changeLog/changes/002-insert-test-hotels.yaml::002-insert-test-hotels::cascade ran successfully in 81ms
+2026-02-19 22:04:27.799 INFO  [main] liquibase.util - UPDATE SUMMARY
+2026-02-19 22:04:27.799 INFO  [main] liquibase.util - Run:                          2
+2026-02-19 22:04:27.799 INFO  [main] liquibase.util - Previously run:               0
+2026-02-19 22:04:27.799 INFO  [main] liquibase.util - Filtered out:                 0
+2026-02-19 22:04:27.799 INFO  [main] liquibase.util - -------------------------------
+2026-02-19 22:04:27.799 INFO  [main] liquibase.util - Total change sets:            2
+2026-02-19 22:04:27.800 INFO  [main] liquibase.util - Update summary generated
+2026-02-19 22:04:27.801 INFO  [main] liquibase.command - Update command completed successfully.
+2026-02-19 22:04:27.801 INFO  [main] liquibase.ui - Liquibase: Update has been successful. Rows affected: 73
+2026-02-19 22:04:27.803 INFO  [main] liquibase.lockservice - Successfully released change log lock
+2026-02-19 22:04:27.803 INFO  [main] liquibase.command - Command execution complete
+2026-02-19 22:04:27.853 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19 22:04:27.897 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-19 22:04:27.928 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-19 22:04:28.152 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19 22:04:29.080 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19 22:04:29.163 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 22:04:29.401 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-19 22:04:29.892 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19 22:04:30.202 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8092"]
+2026-02-19 22:04:30.217 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8092 (http) with context path ''
+2026-02-19 22:04:30.226 INFO  [main] o.s.hotelApi.HotelApiApplication - Started HotelApiApplication in 5.078 seconds (process running for 5.584)
+2026-02-19 22:04:53.074 INFO  [http-nio-8092-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19 22:04:53.074 INFO  [http-nio-8092-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-19 22:04:53.075 INFO  [http-nio-8092-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-02-19 22:04:53.208 INFO  [http-nio-8092-exec-1] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 3
+2026-02-19 22:04:55.824 INFO  [http-nio-8092-exec-2] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 1
+2026-02-19 22:04:57.988 INFO  [http-nio-8092-exec-3] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 3
+2026-02-19 22:04:59.298 INFO  [http-nio-8092-exec-9] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 3
+2026-02-19 22:05:04.078 INFO  [http-nio-8092-exec-5] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 3
+2026-02-19 22:05:08.135 INFO  [http-nio-8092-exec-6] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 1
+2026-02-19 22:05:09.398 INFO  [http-nio-8092-exec-7] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 1
+2026-02-19 22:05:11.844 INFO  [http-nio-8092-exec-8] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 1
+2026-02-19 22:05:29.748 INFO  [http-nio-8092-exec-4] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 2, count: 3
+2026-02-19 22:05:34.293 INFO  [http-nio-8092-exec-10] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 3
+2026-02-19 22:05:39.921 INFO  [http-nio-8092-exec-1] o.s.h.service.impl.HotelServiceImpl - Adding amenities to hotel ID: 1, count: 1
+2026-02-19 22:05:41.902 INFO  [http-nio-8092-exec-2] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels/1/amenities, message=Malformed or missing request body
+2026-02-19 22:05:45.545 INFO  [http-nio-8092-exec-3] o.s.h.e.GlobalExceptionHandler - Handled client error: type=, status=400, path=uri=/property-view/hotels, message=Validation failed
+2026-02-19 22:06:01.466 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19 22:06:01.467 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-19 22:06:01.469 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

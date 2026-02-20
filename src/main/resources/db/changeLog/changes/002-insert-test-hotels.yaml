@@ -1,0 +1,596 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-insert-test-hotels
+      author: cascade
+      changes:
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: house_number, valueNumeric: 9 }
+              - column: { name: street, value: "Pobediteley Avenue" }
+              - column: { name: city, value: "Minsk" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "220004" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: check_in, value: "14:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: name, value: "DoubleTree by Hilton Minsk" }
+              - column: { name: brand, value: "Hilton" }
+              - column: { name: description, value: "A luxury hotel in Minsk" }
+              - column: { name: address_id, valueNumeric: 1 }
+              - column: { name: arrival_time_id, valueNumeric: 1 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: hotel_id, valueNumeric: 1 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 17 309-80-00" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 101 }
+              - column: { name: hotel_id, valueNumeric: 1 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "doubletreeminsk.info@hilton.com" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 1 }
+              - column: { name: amenity, value: "Free parking" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 1 }
+              - column: { name: amenity, value: "Free WiFi" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 1 }
+              - column: { name: amenity, value: "Non-smoking rooms" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: house_number, valueNumeric: 15 }
+              - column: { name: street, value: "Sovetskaya Street" }
+              - column: { name: city, value: "Brest" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "224005" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: check_in, value: "15:00" }
+              - column: { name: check_out, value: "11:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: name, value: "Hermitage Hotel Brest" }
+              - column: { name: brand, value: "Hermitage" }
+              - column: { name: description, value: "Business hotel in Brest city center" }
+              - column: { name: address_id, valueNumeric: 2 }
+              - column: { name: arrival_time_id, valueNumeric: 2 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: hotel_id, valueNumeric: 2 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 16 200-10-20" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 102 }
+              - column: { name: hotel_id, valueNumeric: 2 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "info@hermitage-brest.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 2 }
+              - column: { name: amenity, value: "Free WiFi" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 2 }
+              - column: { name: amenity, value: "Airport shuttle" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: house_number, valueNumeric: 7 }
+              - column: { name: street, value: "Zamkovaya Street" }
+              - column: { name: city, value: "Grodno" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "230025" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: check_in, value: "14:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: name, value: "Neman Hotel Grodno" }
+              - column: { name: brand, value: "Neman" }
+              - column: { name: description, value: "Comfort stay near historical center" }
+              - column: { name: address_id, valueNumeric: 3 }
+              - column: { name: arrival_time_id, valueNumeric: 3 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: hotel_id, valueNumeric: 3 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 15 200-30-40" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 103 }
+              - column: { name: hotel_id, valueNumeric: 3 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "info@grodno-hotel.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 3 }
+              - column: { name: amenity, value: "Breakfast" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 3 }
+              - column: { name: amenity, value: "Free parking" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: house_number, valueNumeric: 22 }
+              - column: { name: street, value: "Lenina Avenue" }
+              - column: { name: city, value: "Vitebsk" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "210015" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: check_in, value: "13:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: name, value: "Vitebsk Hotel" }
+              - column: { name: brand, value: "Vitebsk" }
+              - column: { name: description, value: "Classic hotel near city attractions" }
+              - column: { name: address_id, valueNumeric: 4 }
+              - column: { name: arrival_time_id, valueNumeric: 4 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: hotel_id, valueNumeric: 4 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 21 260-20-30" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 104 }
+              - column: { name: hotel_id, valueNumeric: 4 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "info@vitebsk-hotel.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 4 }
+              - column: { name: amenity, value: "Free WiFi" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 4 }
+              - column: { name: amenity, value: "Pet friendly" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: house_number, valueNumeric: 3 }
+              - column: { name: street, value: "Prospekt Lenina" }
+              - column: { name: city, value: "Gomel" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "246003" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: check_in, value: "14:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: name, value: "Park Hotel Gomel" }
+              - column: { name: brand, value: "Park" }
+              - column: { name: description, value: "Hotel near park area" }
+              - column: { name: address_id, valueNumeric: 5 }
+              - column: { name: arrival_time_id, valueNumeric: 5 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: hotel_id, valueNumeric: 5 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 23 200-11-22" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 105 }
+              - column: { name: hotel_id, valueNumeric: 5 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "info@parkhotel-gomel.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 5 }
+              - column: { name: amenity, value: "Spa" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 5 }
+              - column: { name: amenity, value: "Gym" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: house_number, valueNumeric: 10 }
+              - column: { name: street, value: "Pervomayskaya Street" }
+              - column: { name: city, value: "Mogilev" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "212030" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: check_in, value: "15:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: name, value: "Tourist Hotel Mogilev" }
+              - column: { name: brand, value: "Tourist" }
+              - column: { name: description, value: "Convenient hotel for city trips" }
+              - column: { name: address_id, valueNumeric: 6 }
+              - column: { name: arrival_time_id, valueNumeric: 6 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: hotel_id, valueNumeric: 6 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 22 270-40-50" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 106 }
+              - column: { name: hotel_id, valueNumeric: 6 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "info@tourist-mogilev.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 6 }
+              - column: { name: amenity, value: "Restaurant" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 6 }
+              - column: { name: amenity, value: "Conference room" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: house_number, valueNumeric: 1 }
+              - column: { name: street, value: "Molodezhnaya Street" }
+              - column: { name: city, value: "Baranovichi" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "225320" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: check_in, value: "14:00" }
+              - column: { name: check_out, value: "11:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: name, value: "Baranovichi Hotel" }
+              - column: { name: brand, value: "Baranovichi" }
+              - column: { name: description, value: "Cozy stay in Baranovichi" }
+              - column: { name: address_id, valueNumeric: 7 }
+              - column: { name: arrival_time_id, valueNumeric: 7 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: hotel_id, valueNumeric: 7 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 16 300-44-55" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 107 }
+              - column: { name: hotel_id, valueNumeric: 7 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "booking@baranovichi.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 7 }
+              - column: { name: amenity, value: "Free parking" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 7 }
+              - column: { name: amenity, value: "Breakfast" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: house_number, valueNumeric: 18 }
+              - column: { name: street, value: "Irkutsk-Pinskaya Street" }
+              - column: { name: city, value: "Pinsk" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "225710" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: check_in, value: "15:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: name, value: "Pina Hotel Pinsk" }
+              - column: { name: brand, value: "Pina" }
+              - column: { name: description, value: "Riverside hotel in Pinsk" }
+              - column: { name: address_id, valueNumeric: 8 }
+              - column: { name: arrival_time_id, valueNumeric: 8 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: hotel_id, valueNumeric: 8 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 16 500-60-70" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 108 }
+              - column: { name: hotel_id, valueNumeric: 8 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "info@pina-pinsk.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 8 }
+              - column: { name: amenity, value: "Free WiFi" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 8 }
+              - column: { name: amenity, value: "Non-smoking rooms" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: house_number, valueNumeric: 5 }
+              - column: { name: street, value: "Socialisticheskaya Street" }
+              - column: { name: city, value: "Bobruisk" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "213800" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: check_in, value: "14:00" }
+              - column: { name: check_out, value: "12:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: name, value: "Bobruisk City Hotel" }
+              - column: { name: brand, value: "Bobruisk" }
+              - column: { name: description, value: "Affordable stay in Bobruisk" }
+              - column: { name: address_id, valueNumeric: 9 }
+              - column: { name: arrival_time_id, valueNumeric: 9 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: hotel_id, valueNumeric: 9 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 22 500-77-88" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 109 }
+              - column: { name: hotel_id, valueNumeric: 9 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "hello@bobruisk-hotel.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 9 }
+              - column: { name: amenity, value: "Free parking" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 9 }
+              - column: { name: amenity, value: "Family rooms" }
+
+        - insert:
+            tableName: address
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: house_number, valueNumeric: 12 }
+              - column: { name: street, value: "Gagarina Street" }
+              - column: { name: city, value: "Lida" }
+              - column: { name: country, value: "Belarus" }
+              - column: { name: post_code, value: "231300" }
+
+        - insert:
+            tableName: arrival_time
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: check_in, value: "15:00" }
+              - column: { name: check_out, value: "11:00" }
+
+        - insert:
+            tableName: hotel
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: name, value: "Lida Castle Hotel" }
+              - column: { name: brand, value: "Castle" }
+              - column: { name: description, value: "Hotel near Lida attractions" }
+              - column: { name: address_id, valueNumeric: 10 }
+              - column: { name: arrival_time_id, valueNumeric: 10 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: hotel_id, valueNumeric: 10 }
+              - column: { name: contact_type, value: "PHONE" }
+              - column: { name: contact_value, value: "+375 15 420-30-40" }
+              - column: { name: display_order, valueNumeric: 0 }
+
+        - insert:
+            tableName: contacts
+            columns:
+              - column: { name: id, valueNumeric: 110 }
+              - column: { name: hotel_id, valueNumeric: 10 }
+              - column: { name: contact_type, value: "EMAIL" }
+              - column: { name: contact_value, value: "info@lida-castle.by" }
+              - column: { name: display_order, valueNumeric: 1 }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 10 }
+              - column: { name: amenity, value: "Free WiFi" }
+
+        - insert:
+            tableName: hotel_amenities
+            columns:
+              - column: { name: hotel_id, valueNumeric: 10 }
+              - column: { name: amenity, value: "Restaurant" }
+
+        - sql:
+            dbms: h2
+            sql: "ALTER TABLE address ALTER COLUMN id RESTART WITH 11"
+
+        - sql:
+            dbms: h2
+            sql: "ALTER TABLE arrival_time ALTER COLUMN id RESTART WITH 11"
+
+        - sql:
+            dbms: h2
+            sql: "ALTER TABLE hotel ALTER COLUMN id RESTART WITH 11"
+
+        - sql:
+            dbms: h2
+            sql: "ALTER TABLE contacts ALTER COLUMN id RESTART WITH 111"

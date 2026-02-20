@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  hotel-api:
+    build:
+      context: .
+      dockerfile: dockerfile
+    container_name: hotel-api
+    ports:
+      - "8092:8092"
+    environment:
+      SERVER_PORT: 8092
+    restart: unless-stopped
